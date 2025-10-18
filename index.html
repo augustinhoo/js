@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript - Guia de Estudos</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-dark">
+    <!-- Header -->
+    <header class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">
+                <i class="bi bi-code-slash me-2"></i>
+                JavaScript Estudos
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#conceitos">Conceitos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#sintaxe">Sintaxe</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#avancado">Avançado</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section bg-gradient text-white py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h1 class="display-4 fw-bold mb-3">
+                        Aprenda JavaScript
+                        <span class="text-warning">do Zero</span>
+                    </h1>
+                    <p class="lead mb-4">
+                        Um guia completo e interativo para dominar os conceitos fundamentais do JavaScript. 
+                        Explore cada tópico de forma organizada e prática.
+                    </p>
+                    <a href="#conceitos" class="btn btn-warning btn-lg px-4 py-2">
+                        <i class="bi bi-play-fill me-2"></i>
+                        Começar Estudos
+                    </a>
+                </div>
+                <div class="col-lg-4 text-center">
+                    <div class="hero-icon">
+                        <i class="bi bi-laptop display-1"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container my-5">
+        <!-- Conceitos Fundamentais -->
+        <section id="conceitos" class="mb-5">
+            <div class="section-header text-center mb-4">
+                <h2 class="display-5 fw-bold text-primary">Conceitos Fundamentais</h2>
+                <p class="text-muted">Base essencial para começar com JavaScript</p>
+            </div>
+
+            <div class="accordion" id="conceitosAccordion">
+                <!-- Conceitos Básicos -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#conceitos-basicos">
+                            <i class="bi bi-lightbulb me-2 text-warning"></i>
+                            Conceitos Básicos
+                        </button>
+                    </h2>
+                    <div id="conceitos-basicos" class="accordion-collapse collapse show" data-bs-parent="#conceitosAccordion">
+                        <div class="accordion-body">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <h5><i class="bi bi-check-circle text-success me-2"></i>Case-sensitive</h5>
+                                    <p>JavaScript diferencia maiúsculas de minúsculas. Por exemplo, <code>var</code> é diferente de <code>Var</code>.</p>
+                                </div>
+                                <div class="col-md-6">
+                                    <h5><i class="bi bi-check-circle text-success me-2"></i>Ponto e vírgula</h5>
+                                    <p>Embora não seja obrigatório em todos os casos, o ponto e vírgula <code>;</code> é geralmente usado para separar instruções.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Comentários -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#comentarios">
+                            <i class="bi bi-chat-dots me-2 text-info"></i>
+                            Comentários
+                        </button>
+                    </h2>
+                    <div id="comentarios" class="accordion-collapse collapse" data-bs-parent="#conceitosAccordion">
+                        <div class="accordion-body">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <h5>De uma linha</h5>
+                                    <pre><code class="language-javascript">// Este é um comentário</code></pre>
+                                </div>
+                                <div class="col-md-6">
+                                    <h5>De múltiplas linhas</h5>
+                                    <pre><code class="language-javascript">/* Este é um comentário
+   de múltiplas linhas */</code></pre>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tipos de Dados -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#tipos-dados">
+                            <i class="bi bi-database me-2 text-primary"></i>
+                            Tipos de Dados
+                        </button>
+                    </h2>
+                    <div id="tipos-dados" class="accordion-collapse collapse" data-bs-parent="#conceitosAccordion">
+                        <div class="accordion-body">
+                            <div class="row g-3">
+                                <div class="col-md-4">
+                                    <div class="card h-100">
+                                        <div class="card-body">
+                                            <h6 class="card-title text-primary">Números</h6>
+                                            <pre><code>let num = 42;</code></pre>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="card h-100">
+                                        <div class="card-body">
+                                            <h6 class="card-title text-success">Strings</h6>
+                                            <pre><code>let str = "Olá, mundo!";</code></pre>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="card h-100">
+                                        <div class="card-body">
+                                            <h6 class="card-title text-warning">Booleanos</h6>
+                                            <pre><code>let bool = true;</code></pre>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="card h-100">
+                                        <div class="card-body">
+                                            <h6 class="card-title text-danger">Null</h6>
+                                            <pre><code>let n = null;</code></pre>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="card h-100">
+                                        <div class="card-body">
+                                            <h6 class="card-title text-info">Undefined</h6>
+                                            <pre><code>let nome;</code></pre>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="card h-100">
+                                        <div class="card-body">
+                                            <h6 class="card-title text-secondary">Arrays</h6>
+                                            <pre><code>let numeros = [1, 2, 3, 4, 5];</code></pre>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="mt-3">
+                                <h6>Objetos</h6>
+                                <pre><code class="language-javascript">let pessoa = {
+    nome: "João",
+    idade: 30,
+    cidade: "São Paulo"
+};</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Variáveis -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#variaveis">
+                            <i class="bi bi-box me-2 text-success"></i>
+                            Variáveis
+                        </button>
+                    </h2>
+                    <div id="variaveis" class="accordion-collapse collapse" data-bs-parent="#conceitosAccordion">
+                        <div class="accordion-body">
+                            <div class="row g-3">
+                                <div class="col-md-4">
+                                    <div class="card border-primary">
+                                        <div class="card-header bg-primary text-white">
+                                            <h6 class="mb-0">var</h6>
+                                        </div>
+                                        <div class="card-body">
+                                            <p class="small">Escopo global ou de função</p>
+                                            <pre><code>var usuario_logado = 'vagner';</code></pre>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="card border-success">
+                                        <div class="card-header bg-success text-white">
+                                            <h6 class="mb-0">let</h6>
+                                        </div>
+                                        <div class="card-body">
+                                            <p class="small">Escopo de bloco</p>
+                                            <pre><code>let nome = 'João';</code></pre>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="card border-warning">
+                                        <div class="card-header bg-warning text-dark">
+                                            <h6 class="mb-0">const</h6>
+                                        </div>
+                                        <div class="card-body">
+                                            <p class="small">Constante (não reatribuível)</p>
+                                            <pre><code>const usuario = "João";
+const idade = 30;</code></pre>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sintaxe e Operadores -->
+        <section id="sintaxe" class="mb-5">
+            <div class="section-header text-center mb-4">
+                <h2 class="display-5 fw-bold text-primary">Sintaxe e Operadores</h2>
+                <p class="text-muted">Aprenda a sintaxe básica e operadores essenciais</p>
+            </div>
+
+            <div class="accordion" id="sintaxeAccordion">
+                <!-- Impressões -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#impressoes">
+                            <i class="bi bi-printer me-2 text-info"></i>
+                            Impressões em JavaScript
+                        </button>
+                    </h2>
+                    <div id="impressoes" class="accordion-collapse collapse show" data-bs-parent="#sintaxeAccordion">
+                        <div class="accordion-body">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <h6><code>console.log()</code></h6>
+                                    <p class="small text-muted">Imprime no console do navegador</p>
+                                    <pre><code>console.log('Olá, mundo!' + usuario);</code></pre>
+                                </div>
+                                <div class="col-md-6">
+                                    <h6><code>alert()</code></h6>
+                                    <p class="small text-muted">Exibe caixa de diálogo</p>
+                                    <pre><code>alert("Atenção!");</code></pre>
+                                </div>
+                                <div class="col-md-6">
+                                    <h6><code>confirm()</code></h6>
+                                    <p class="small text-muted">Caixa com OK/Cancelar</p>
+                                    <pre><code>let resposta = confirm("Continuar?");</code></pre>
+                                </div>
+                                <div class="col-md-6">
+                                    <h6><code>prompt()</code></h6>
+                                    <p class="small text-muted">Campo de entrada de texto</p>
+                                    <pre><code>prompt("Digite seu usuario");</code></pre>
+                                </div>
+                            </div>
+                            <div class="mt-3">
+                                <h6>Manipulação DOM</h6>
+                                <pre><code class="language-javascript">document.getElementById('mensagem').innerHTML = 'Olá, mundo!';
+document.getElementById('mensagem').textContent = 'Olá, mundo!';</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Concatenação -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#concatenacao">
+                            <i class="bi bi-link me-2 text-warning"></i>
+                            Concatenação
+                        </button>
+                    </h2>
+                    <div id="concatenacao" class="accordion-collapse collapse" data-bs-parent="#sintaxeAccordion">
+                        <div class="accordion-body">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <div class="card">
+                                        <div class="card-header">
+                                            <h6 class="mb-0">Operador +</h6>
+                                        </div>
+                                        <div class="card-body">
+                                            <pre><code>let nome = 'João';
+let sobrenome = 'Silva';
+let fullName = nome + ' ' + sobrenome;</code></pre>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="card">
+                                        <div class="card-header">
+                                            <h6 class="mb-0">Template Literals</h6>
+                                        </div>
+                                        <div class="card-body">
+                                            <pre><code>let nome = 'João';
+let sobrenome = 'Silva';
+let fullName = `${nome} ${sobrenome}`;</code></pre>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="card">
+                                        <div class="card-header">
+                                            <h6 class="mb-0">Método concat()</h6>
+                                        </div>
+                                        <div class="card-body">
+                                            <pre><code>let fullName = nome.concat(' ', sobrenome);</code></pre>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="card">
+                                        <div class="card-header">
+                                            <h6 class="mb-0">Método join()</h6>
+                                        </div>
+                                        <div class="card-body">
+                                            <pre><code>let fullName = [nome, sobrenome].join(' ');</code></pre>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Operadores Aritméticos -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#operadores-aritmeticos">
+                            <i class="bi bi-calculator me-2 text-primary"></i>
+                            Operadores Aritméticos
+                        </button>
+                    </h2>
+                    <div id="operadores-aritmeticos" class="accordion-collapse collapse" data-bs-parent="#sintaxeAccordion">
+                        <div class="accordion-body">
+                            <div class="table-responsive">
+                                <table class="table table-striped">
+                                    <thead class="table-dark">
+                                        <tr>
+                                            <th>Operador</th>
+                                            <th>Descrição</th>
+                                            <th>Exemplo</th>
+                                            <th>Resultado</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td><code>+</code></td>
+                                            <td>Adição</td>
+                                            <td><code>2 + 3</code></td>
+                                            <td>5</td>
+                                        </tr>
+                                        <tr>
+                                            <td><code>-</code></td>
+                                            <td>Subtração</td>
+                                            <td><code>5 - 2</code></td>
+                                            <td>3</td>
+                                        </tr>
+                                        <tr>
+                                            <td><code>*</code></td>
+                                            <td>Multiplicação</td>
+                                            <td><code>4 * 5</code></td>
+                                            <td>20</td>
+                                        </tr>
+                                        <tr>
+                                            <td><code>/</code></td>
+                                            <td>Divisão</td>
+                                            <td><code>10 / 2</code></td>
+                                            <td>5</td>
+                                        </tr>
+                                        <tr>
+                                            <td><code>%</code></td>
+                                            <td>Módulo</td>
+                                            <td><code>17 % 5</code></td>
+                                            <td>2</td>
+                                        </tr>
+                                        <tr>
+                                            <td><code>**</code></td>
+                                            <td>Exponenciação</td>
+                                            <td><code>2 ** 3</code></td>
+                                            <td>8</td>
+                                        </tr>
+                                        <tr>
+                                            <td><code>++</code></td>
+                                            <td>Incremento</td>
+                                            <td><code>x++</code></td>
+                                            <td>x + 1</td>
+                                        </tr>
+                                        <tr>
+                                            <td><code>--</code></td>
+                                            <td>Decremento</td>
+                                            <td><code>x--</code></td>
+                                            <td>x - 1</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Operadores de Comparação -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#operadores-comparacao">
+                            <i class="bi bi-arrows-angle-contract me-2 text-success"></i>
+                            Operadores de Comparação
+                        </button>
+                    </h2>
+                    <div id="operadores-comparacao" class="accordion-collapse collapse" data-bs-parent="#sintaxeAccordion">
+                        <div class="accordion-body">
+                            <div class="table-responsive">
+                                <table class="table table-striped">
+                                    <thead class="table-dark">
+                                        <tr>
+                                            <th>Operador</th>
+                                            <th>Descrição</th>
+                                            <th>Exemplo</th>
+                                            <th>Resultado</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td><code>==</code></td>
+                                            <td>Igualdade</td>
+                                            <td><code>5 == 5</code></td>
+                                            <td>true</td>
+                                        </tr>
+                                        <tr>
+                                            <td><code>!=</code></td>
+                                            <td>Desigualdade</td>
+                                            <td><code>5 != 3</code></td>
+                                            <td>true</td>
+                                        </tr>
+                                        <tr>
+                                            <td><code>===</code></td>
+                                            <td>Identidade (valor e tipo)</td>
+                                            <td><code>5 === '5'</code></td>
+                                            <td>false</td>
+                                        </tr>
+                                        <tr>
+                                            <td><code>!==</code></td>
+                                            <td>Diferença (valor ou tipo)</td>
+                                            <td><code>5 !== '5'</code></td>
+                                            <td>true</td>
+                                        </tr>
+                                        <tr>
+                                            <td><code>&gt;</code></td>
+                                            <td>Maior que</td>
+                                            <td><code>5 &gt; 3</code></td>
+                                            <td>true</td>
+                                        </tr>
+                                        <tr>
+                                            <td><code>&lt;</code></td>
+                                            <td>Menor que</td>
+                                            <td><code>5 &lt; 3</code></td>
+                                            <td>false</td>
+                                        </tr>
+                                        <tr>
+                                            <td><code>&gt;=</code></td>
+                                            <td>Maior ou igual</td>
+                                            <td><code>5 &gt;= 5</code></td>
+                                            <td>true</td>
+                                        </tr>
+                                        <tr>
+                                            <td><code>&lt;=</code></td>
+                                            <td>Menor ou igual</td>
+                                            <td><code>5 &lt;= 5</code></td>
+                                            <td>true</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Estruturas Avançadas -->
+        <section id="avancado" class="mb-5">
+            <div class="section-header text-center mb-4">
+                <h2 class="display-5 fw-bold text-primary">Estruturas Avançadas</h2>
+                <p class="text-muted">Condicionais, laços e funções para controle de fluxo</p>
+            </div>
+
+            <div class="accordion" id="avancadoAccordion">
+                <!-- Condicionais -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#condicionais">
+                            <i class="bi bi-diagram-3 me-2 text-warning"></i>
+                            Condicionais
+                        </button>
+                    </h2>
+                    <div id="condicionais" class="accordion-collapse collapse show" data-bs-parent="#avancadoAccordion">
+                        <div class="accordion-body">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <div class="card">
+                                        <div class="card-header bg-primary text-white">
+                                            <h6 class="mb-0">If</h6>
+                                        </div>
+                                        <div class="card-body">
+                                            <pre><code>let x = 5;
+if (x > 10) {
+    console.log("x é maior que 10");
+}</code></pre>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="card">
+                                        <div class="card-header bg-success text-white">
+                                            <h6 class="mb-0">If-Else</h6>
+                                        </div>
+                                        <div class="card-body">
+                                            <pre><code>let x = 5;
+if (x > 10) {
+    console.log("x é maior que 10");
+} else {
+    console.log("x é menor ou igual a 10");
+}</code></pre>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="card">
+                                        <div class="card-header bg-warning text-dark">
+                                            <h6 class="mb-0">If-Else-If</h6>
+                                        </div>
+                                        <div class="card-body">
+                                            <pre><code>let x = 5;
+if (x > 10) {
+    console.log("x é maior que 10");
+} else if (x == 5) {
+    console.log("x é igual a 5");
+} else {
+    console.log("x é menor que 5");
+}</code></pre>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="card">
+                                        <div class="card-header bg-info text-white">
+                                            <h6 class="mb-0">Switch</h6>
+                                        </div>
+                                        <div class="card-body">
+                                            <pre><code>let dia = "segunda";
+switch (dia) {
+    case "segunda":
+        console.log("Hoje é segunda-feira");
+        break;
+    case "terça":
+        console.log("Hoje é terça-feira");
+        break;
+    default:
+        console.log("Outro dia");
+}</code></pre>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Funções -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#funcoes">
+                            <i class="bi bi-gear me-2 text-primary"></i>
+                            Funções
+                        </button>
+                    </h2>
+                    <div id="funcoes" class="accordion-collapse collapse" data-bs-parent="#avancadoAccordion">
+                        <div class="accordion-body">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <div class="card">
+                                        <div class="card-header">
+                                            <h6 class="mb-0">Declaração de Função</h6>
+                                        </div>
+                                        <div class="card-body">
+                                            <pre><code>function alerta() {
+    alert('gostou!')
+}
+
+document.getElementById('alterarMensagem')
+    .addEventListener('click', alerta);</code></pre>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="card">
+                                        <div class="card-header">
+                                            <h6 class="mb-0">Expressão de Função</h6>
+                                        </div>
+                                        <div class="card-body">
+                                            <pre><code>const somar = function(a, b) {
+    return a + b;
+};
+
+// Chamando a função
+console.log(somar(5, 3)); // Saída: 8</code></pre>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Laços -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#lacos">
+                            <i class="bi bi-arrow-repeat me-2 text-success"></i>
+                            Laços (Loops)
+                        </button>
+                    </h2>
+                    <div id="lacos" class="accordion-collapse collapse" data-bs-parent="#avancadoAccordion">
+                        <div class="accordion-body">
+                            <div class="card">
+                                <div class="card-header">
+                                    <h6 class="mb-0">Exemplo: Loop While para Login</h6>
+                                </div>
+                                <div class="card-body">
+                                    <pre><code class="language-javascript">var usuario, senha;
+
+while (true) {
+    usuario = prompt("Digite seu usuário:");
+    senha = prompt("Digite sua senha:");
+
+    if (usuario === "admin" && senha === "123456") {
+        alert("Login realizado com sucesso!");
+        break; // sai do loop
+    } else {
+        alert("Usuário ou senha incorretos!");
+    }
+}</code></pre>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DOM Manipulation -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#dom">
+                            <i class="bi bi-code-square me-2 text-info"></i>
+                            Manipulando o DOM
+                        </button>
+                    </h2>
+                    <div id="dom" class="accordion-collapse collapse" data-bs-parent="#avancadoAccordion">
+                        <div class="accordion-body">
+                            <div class="row g-3">
+                                <div class="col-md-4">
+                                    <div class="card">
+                                        <div class="card-header">
+                                            <h6 class="mb-0">innerHTML</h6>
+                                        </div>
+                                        <div class="card-body">
+                                            <p class="small text-muted">Altera o conteúdo HTML</p>
+                                            <pre><code>let paragrafo = document
+    .getElementById("meuParagrafo");
+paragrafo.innerHTML = "Novo texto";</code></pre>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="card">
+                                        <div class="card-header">
+                                            <h6 class="mb-0">textContent</h6>
+                                        </div>
+                                        <div class="card-body">
+                                            <p class="small text-muted">Altera apenas o texto</p>
+                                            <pre><code>let titulo = document
+    .getElementById("meuTitulo");
+titulo.textContent = "Este é um título";</code></pre>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="card">
+                                        <div class="card-header">
+                                            <h6 class="mb-0">appendChild</h6>
+                                        </div>
+                                        <div class="card-body">
+                                            <p class="small text-muted">Adiciona novo elemento</p>
+                                            <pre><code>let lista = document
+    .getElementById("minhaLista");
+let novoItem = document
+    .createElement("li");
+novoItem.textContent = "Novo item";
+lista.appendChild(novoItem);</code></pre>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Próximos Passos -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#proximos-passos">
+                            <i class="bi bi-arrow-right-circle me-2 text-warning"></i>
+                            Para Aprofundar seus Conhecimentos
+                        </button>
+                    </h2>
+                    <div id="proximos-passos" class="accordion-collapse collapse" data-bs-parent="#avancadoAccordion">
+                        <div class="accordion-body">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <div class="card border-primary">
+                                        <div class="card-body">
+                                            <h6 class="card-title text-primary">
+                                                <i class="bi bi-tree me-2"></i>DOM (Document Object Model)
+                                            </h6>
+                                            <p class="card-text small">Manipulação de elementos HTML de forma dinâmica.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="card border-success">
+                                        <div class="card-body">
+                                            <h6 class="card-title text-success">
+                                                <i class="bi bi-cursor me-2"></i>Eventos
+                                            </h6>
+                                            <p class="card-text small">Resposta a ações do usuário (clicar, mover o mouse, etc.).</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="card border-warning">
+                                        <div class="card-body">
+                                            <h6 class="card-title text-warning">
+                                                <i class="bi bi-clock me-2"></i>Async/Await
+                                            </h6>
+                                            <p class="card-text small">Trabalhar com código assíncrono de forma mais limpa.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="card border-info">
+                                        <div class="card-body">
+                                            <h6 class="card-title text-info">
+                                                <i class="bi bi-puzzle me-2"></i>Módulos
+                                            </h6>
+                                            <p class="card-text small">Organizar código em módulos reutilizáveis.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="card border-secondary">
+                                        <div class="card-body">
+                                            <h6 class="card-title text-secondary">
+                                                <i class="bi bi-collection me-2"></i>Bibliotecas e Frameworks
+                                            </h6>
+                                            <p class="card-text small">jQuery, React, Angular, Vue.js, etc.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-8">
+                    <h5><i class="bi bi-code-slash me-2"></i>JavaScript Estudos</h5>
+                    <p class="mb-0">Guia completo para aprender JavaScript do básico ao avançado.</p>
+                </div>
+                <div class="col-md-4 text-md-end">
+                    <p class="mb-0">
+                        <i class="bi bi-calendar3 me-2"></i>
+                        Atualizado em 2024
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Prism.js for syntax highlighting -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-core.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/plugins/autoloader/prism-autoloader.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
